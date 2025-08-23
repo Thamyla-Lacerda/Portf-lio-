@@ -101,7 +101,7 @@ event.preventDefault()
     const nome = document.getElementById('nome').value;
     const mensagem = document.getElementById('mensagem').value;
     const telemovel = '351968090799';
-    const texto = `Olá, me chamo ${'nome'}, ${'mensagem'}`
+    const texto = `Olá, me chamo ${nome}, ${mensagem}`
 const msgFormatada = encodeURIComponent(texto)
 
 const url = `https://wa.me/${351968090799}?text=${msgFormatada}`;
@@ -113,5 +113,6 @@ window.open(url, '_blank');
 
 
 </html>
+
 
 
